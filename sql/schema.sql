@@ -47,7 +47,7 @@ CREATE TABLE Projects(
 
 CREATE TABLE ProjectLocations(
 	project_id VARCHAR(16) NOT NULL ,
-	province_code NVARCHAR(30) NOT NULL,
+	province_codes NVARCHAR(30) NOT NULL,
 	location_name NVARCHAR(150) NULL,
 	location_type NVARCHAR(30) NOT NULL, 
 	latitude DECIMAL(9,6) NOT NULL, 
