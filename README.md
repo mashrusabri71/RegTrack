@@ -1,5 +1,22 @@
 # RegTrack
 # RegTrack
+
+## Project Motivation & Overview
+
+After coming across the Software Developer position at ICI Innovations and learning about the company's operations, I became curious about the day-to-day challenges they address in project and regulatory information management. To explore this domain, I developed **RegTrack** as an independent, hands-on learning project.
+
+I extracted approximately 6,600 environmental assessment records from publicly available Canadian government data, including project statuses, industry classifications, organizations, and geospatial information.
+
+Using Python and Pandas, I cleaned, transformed, and validated the data before loading it into a normalized SQL Server database through PyODBC.
+
+Finally, I developed an interactive Power BI dashboard that provides a bird's-eye view of environmental assessment activity across Canada, addressing questions such as:
+
+- How many assessments are ongoing, completed, or terminated?
+- How are projects distributed across provinces and industries?
+- Which organizations are involved in these projects?
+- How has environmental assessment activity changed over time?
+
+Through RegTrack, I explored how complex regulatory data can be collected, structured, managed, and transformed into meaningful insights using practical software and data engineering techniques.
 ### Environmental Assessment Intelligence Platform
 
 RegTrack is a data-driven environmental assessment tracking platform designed to help environmental consultants, regulatory analysts, and business development teams explore Canadian environmental assessment projects through an interactive dashboard.
