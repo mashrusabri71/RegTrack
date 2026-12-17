@@ -1,5 +1,9 @@
 # RegTrack
 
+## Dashboard Preview
+
+![RegTrack Dashboard](dashboard/dashboard-preview.png)
+
 ## Project Motivation & Overview
 
 After coming across the Software Developer position at ICI Innovations and learning about the company's operations, I became curious about the day-to-day challenges they address in project and regulatory information management. To explore this domain, I developed **RegTrack** as an independent, hands-on learning project.
@@ -25,10 +29,6 @@ RegTrack is a data-driven environmental assessment tracking platform designed to
 Although environmental assessment information is publicly available, manually researching thousands of project records, identifying relevant organizations, and comparing assessment activity across industries can be time-consuming.
 
 RegTrack simplifies this process by transforming raw government data into structured, accessible, and interactive information.
-
-## Dashboard Preview
-
-![RegTrack Dashboard](dashboard/dashboard-preview.png)
 
 ## Key Features
 
