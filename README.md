@@ -1,5 +1,4 @@
 # RegTrack
-# RegTrack
 
 ## Project Motivation & Overview
 
