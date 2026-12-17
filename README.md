@@ -56,15 +56,7 @@ RegTrack simplifies this process by transforming raw government data into struct
 
 The project follows a medallion-inspired data architecture.
 
-```mermaid
-flowchart TD
-    A[Government REST API] --> B[Bronze: Raw Data]
-    B --> C[Silver: Python Transformation]
-    C --> D[SQL Server Staging]
-    D --> E[Normalized Relational Database]
-    E --> F[Gold: Analytical SQL View]
-    F --> G[Power BI Dashboard]
-```
+![Medallion Architecture](docs/medallion-architecture.png)
 
 ## Database Design
 
@@ -79,6 +71,8 @@ The relational database consists of seven core tables:
 - ProjectAuthorities
 
 The database uses primary keys, foreign keys, composite keys, and check constraints to maintain referential integrity and support structured queries.
+
+![Database Schema](docs/database-schema.png)
 
 ## Data Validation and Quality Assurance
 
